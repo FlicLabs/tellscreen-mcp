@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tellscreen": {
+      "type": "http",
+      "url": "https://tellscreen.com/mcp"
+    }
+  }
+}

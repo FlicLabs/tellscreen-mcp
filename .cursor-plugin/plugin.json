@@ -1,0 +1,36 @@
+{
+  "name": "tellscreen",
+  "displayName": "Tellscreen",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for Tellscreen (tellscreen v1.0.0, 4 live tools): convert remote video links or local .mp4/.mov/.webm screen recordings into numbered change lists with spoken words, on-screen locations, verification checks, and timestamped screenshots—or open a browser recording link for a user to show a bug or UI review.",
+  "author": {
+    "name": "Tellscreen",
+    "email": "hello@tellscreen.com"
+  },
+  "publisher": "FlicLabs",
+  "homepage": "https://tellscreen.com",
+  "repository": "https://github.com/FlicLabs/tellscreen-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "developer-tools",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "screen-recording",
+    "video-to-code",
+    "bug-repro",
+    "design-review",
+    "loom",
+    "ui-feedback",
+    "streamable-http"
+  ],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "screen-recording",
+    "video-to-code",
+    "bug-repro"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

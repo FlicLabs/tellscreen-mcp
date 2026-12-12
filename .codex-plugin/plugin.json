@@ -1,0 +1,47 @@
+{
+  "name": "tellscreen",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for Tellscreen (tellscreen v1.0.0, 4 live tools): convert remote video links or local .mp4/.mov/.webm screen recordings into numbered change lists with spoken words, on-screen locations, verification checks, and timestamped screenshots—or open a browser recording link for a user to show a bug or UI review.",
+  "author": {
+    "name": "Tellscreen",
+    "url": "https://tellscreen.com"
+  },
+  "homepage": "https://tellscreen.com",
+  "repository": "https://github.com/FlicLabs/tellscreen-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "screen-recording",
+    "video-to-code",
+    "bug-repro",
+    "design-review",
+    "loom",
+    "ui-feedback",
+    "streamable-http"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tellscreen",
+    "shortDescription": "Convert screen recordings & videos into AI change lists",
+    "longDescription": "Zero-auth Streamable HTTP MCP server for Tellscreen (tellscreen v1.0.0, 4 live tools): convert remote video links or local .mp4/.mov/.webm screen recordings into numbered change lists with spoken words, on-screen locations, verification checks, and timestamped screenshots—or open a browser recording link for a user to show a bug or UI review.",
+    "developerName": "Tellscreen",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://tellscreen.com",
+    "supportURL": "https://tellscreen.com/llms.txt",
+    "privacyPolicyURL": "https://tellscreen.com/privacy",
+    "defaultPrompt": [
+      "Open a Tellscreen recording link so I can show you a UI bug on my screen and turn it into a change list.",
+      "Convert this screen recording video URL into a numbered change list with screenshots of each moment.",
+      "Generate a one-time Tellscreen upload link for my local QuickTime walkthrough video and poll its change list."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#DC2626"
+  }
+}
