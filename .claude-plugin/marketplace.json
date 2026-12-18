@@ -7,21 +7,21 @@
     "url": "https://tellscreen.com"
   },
   "metadata": {
-    "description": "Official Tellscreen Claude Code plugin marketplace: Turn screen recordings and videos into numbered AI change lists with transcripts & screenshots.",
-    "version": "1.0.0"
+    "description": "Start recordings and get change lists free. Import external videos by link with Pro.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "tellscreen",
       "source": "./",
-      "description": "Zero-auth Streamable HTTP MCP server for Tellscreen (tellscreen v1.0.0, 4 live tools): convert remote video links or local .mp4/.mov/.webm screen recordings into numbered change lists with spoken words, on-screen locations, verification checks, and timestamped screenshots—or open a browser recording link for a user to show a bug or UI review.",
-      "version": "1.0.0",
+      "description": "Start recordings and get change lists free. Import external videos by link with Pro.",
+      "version": "1.1.0",
       "author": {
         "name": "Tellscreen",
         "email": "hello@tellscreen.com",
         "url": "https://tellscreen.com"
       },
-      "homepage": "https://tellscreen.com",
+      "homepage": "https://tellscreen.com/agent-access",
       "repository": "https://github.com/FlicLabs/tellscreen-mcp",
       "license": "MIT",
       "category": "developer-tools",

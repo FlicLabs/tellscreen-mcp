@@ -2,6 +2,14 @@
 
 All notable changes to `FlicLabs/tellscreen-mcp` are documented in this file.
 
+## [1.1.0] - 2026-12-18
+
+Start recordings and get change lists free. Import external videos by link with Pro.
+
+- `get_pricing` provides Pro terms and key setup.
+- `convert_video_link` requires a scoped import key, approval and a request ID.
+- `convert_local_video` accepts no arguments. Keep local paths out of chat and MCP.
+
 ## [1.0.0] - 2026-12-12
 
 ### Added

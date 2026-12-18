@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/tellscreen",
-  "title": "Tellscreen — Screen Recordings to Actionable AI Change Lists MCP",
-  "description": "Turn screen recordings and videos into numbered AI change lists with transcripts & screenshots.",
-  "version": "1.0.0",
-  "websiteUrl": "https://tellscreen.com",
+  "title": "Tellscreen MCP for screen recordings and change lists",
+  "description": "Start recordings and get change lists free. Import external videos by link with Pro.",
+  "version": "1.1.0",
+  "websiteUrl": "https://tellscreen.com/agent-access",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/FlicLabs/tellscreen-mcp/main/assets/icon.png",
